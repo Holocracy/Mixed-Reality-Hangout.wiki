@@ -3,7 +3,7 @@ We are excited to be in our test phase prior to our scheduled app release to the
 
 ![](http://i.imgur.com/bPt99MM.jpg)
 
-We had a max user count of 9 people located in Europe, USA, and Canada. 3 rooms existed at one point during our testing with 4 users placed into each room (the max user count per room was set to 4 as the default).<br><br>
+We had a max user count of 9 people located in Europe, USA, and Canada. 3 rooms existed at one point during our testing with 4 users placed into each room (the max user count per room was set to 4 as the default).<br>
 
 Peace out,<br>
 Jason
