@@ -3,5 +3,5 @@ We are excited to be in our test phase prior to our scheduled app release to the
 
 ![](http://i.imgur.com/bPt99MM.jpg)
 
-Peace out,
+Peace out,<br>
 Jason
