@@ -13,5 +13,7 @@ Testing was successful this evening with a max user count of 19 people joining a
 
 ![](http://i.imgur.com/RETSkYR.png)
 
+We had more than 14,000 gaze object looks counted during our session!
+
 Peace out,<br>
 Jason
