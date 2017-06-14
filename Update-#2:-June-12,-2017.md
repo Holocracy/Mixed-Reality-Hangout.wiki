@@ -7,5 +7,7 @@ We had a max user count of 9 people located in Europe, USA, and Canada. 3 rooms 
 
 ![](http://i.imgur.com/WFRuXuM.png)
 
+We learned valuable lessons now as we plan to target more than >4 people per room for our next scheduled testing session!
+
 Peace out,<br>
 Jason
